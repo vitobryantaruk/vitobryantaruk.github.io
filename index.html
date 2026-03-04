@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Vito Bryan Taruk</title>
+    
+    <!-- Mengambil Font Klasik dari Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400&display=swap" rel="stylesheet">
+
+    <style>
+        /* Reset dasar agar tampilan rapi di semua browser */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #f4f1ea; /* Warna krem lembut klasik */
+            color: #2c2c2c; /* Warna teks abu-abu tua */
+            font-family: 'Lato', sans-serif; /* Font untuk teks isi agar mudah dibaca */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            background-color: #ffffff;
+            width: 100%;
+            max-width: 600px;
+            padding: 60px 40px;
+            border-radius: 8px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            text-align: center;
+            border: 1px solid #e0e0e0;
+        }
+
+        /* Gaya untuk Nama (Font Klasik) */
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+            color: #1a1a1a;
+        }
+
+        /* Garis dekoratif di bawah nama */
+        .divider {
+            width: 60px;
+            height: 3px;
+            background-color: #8c7b70;
+            margin: 20px auto 30px auto;
+        }
+
+        /* Gaya untuk Tentang Saya */
+        .about {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            margin-bottom: 40px;
+            color: #555;
+        }
+
+        .about strong {
+            font-weight: 700;
+            color: #000;
+        }
+
+        /* Gaya untuk Bagian Kontak */
+        .contact-section {
+            border-top: 1px solid #eee;
+            padding-top: 30px;
+        }
+
+        .contact-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .btn {
+            display: inline-block;
+            text-decoration: none;
+            padding: 12px 25px;
+            margin: 5px;
+            border: 1px solid #2c2c2c;
+            color: #2c2c2c;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .btn:hover {
+            background-color: #2c2c2c;
+            color: #fff;
+        }
+
+        /* Footer kecil */
+        footer {
+            margin-top: 40px;
+            font-size: 0.8rem;
+            color: #999;
+        }
+
+        /* Responsif untuk HP */
+        @media (max-width: 480px) {
+            h1 { font-size: 2.2rem; }
+            .container { padding: 40px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Nama Anda -->
+        <h1>Vito Bryan Taruk</h1>
+        <div class="divider"></div>
+
+        <!-- Tentang Saya -->
+        <div class="about">
+            <p>
+                Halo! Saya adalah seorang pelajar yang antusias. 
+                Saat ini saya berusia <strong>15 tahun</strong> dan sedang menempuh pendidikan di 
+                <strong>Kelas 1 SMA GKST 1 Tentena</strong>.
+            </p>
+        </div>
+
+        <!-- Kontak -->
+        <div class="contact-section">
+            <p class="contact-title">Hubungi Saya</p>
+            
+            <a href="https://instagram.com/vitobryantaruk" target="_blank" class="btn">Instagram</a>
+            <a href="https://wa.me/6281243756630" target="_blank" class="btn">WhatsApp</a>
+        </div>
+
+        <footer>
+            &copy; 2023 Vito Bryan Taruk. All Rights Reserved.
+        </footer>
+    </div>
+
+</body>
+</html>
